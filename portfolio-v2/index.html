@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage | Norfashah Adira</title>
+  <meta name="description" content="Digital portfolio of Norfashah Adira, Multimedia Technology student and WebAR developer in Labuan, Malaysia.">
+  <meta property="og:title" content="Norfashah Adira | Digital Portfolio">
+  <meta name="theme-color" content="#E8D6BF">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Lora:wght@400;500;600&family=Caveat:wght@600&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="side">
+    <a class="brand" href="index.html">Paca<span>.</span></a>
+    <button class="toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks" aria-label="Main">
+      <a href="index.html" class="on">Homepage</a>
+      <a href="biodata.html">My Biodata</a>
+      <a href="portfolio.html">My Portfolio</a>
+      <a href="video.html">My Video</a>
+      <a href="comments.html">Your Comments</a>
+    </nav>
+    <p class="side-foot">Norfashah Adira<br>Labuan, Malaysia</p>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="hero-in">
+        <p class="note">welcome to my little corner ☕</p>
+        <h1>Norfashah<br><em>Adira</em></h1>
+        <p class="typed">
+          <span id="typed" data-words="Multimedia Technology Student|Web Developer|3D Modeling">Multimedia Technology Student &amp; Web Developer</span><span class="caret" aria-hidden="true">|</span>
+        </p>
+        <a class="btn" href="portfolio.html">View my work</a>
+        <a class="btn ghost" href="comments.html">Let's talk</a>
+      </div>
+      <div class="cup" aria-hidden="true">
+        <svg viewBox="0 0 220 210" role="img" aria-label="Steaming coffee cup illustration">
+          <path class="steam" d="M88 62C76 46 100 36 88 18" />
+          <path class="steam s2" d="M112 62C100 44 124 34 112 14" />
+          <path class="steam s3" d="M136 62C124 48 146 38 136 22" />
+          <ellipse cx="110" cy="186" rx="86" ry="13" fill="#3b2a2022" />
+          <ellipse cx="110" cy="176" rx="82" ry="13" fill="#E8D5BC" stroke="#3B2A20" stroke-width="3.5" />
+          <path d="M168 88C206 86 206 136 162 134" fill="none" stroke="#3B2A20" stroke-width="9" stroke-linecap="round" />
+          <path d="M50 76H170V112C170 152 146 176 110 176C74 176 50 152 50 112Z" fill="#FBF4E8" stroke="#3B2A20" stroke-width="4" />
+          <path d="M52 108H168" stroke="#C8A27A" stroke-width="10" />
+          <ellipse cx="110" cy="76" rx="60" ry="11" fill="#6F4E37" stroke="#3B2A20" stroke-width="3.5" />
+          <path d="M110 79C98 72 100 66 106 66 109 66 110 69 110 69 110 69 111 66 114 66 120 66 122 72 110 79Z" fill="#E3C9A5" />
+        </svg>
+      </div>
+    </section>
+
+    <div class="card about">
+      <div class="photo-box">
+        <img src="images/me1.JPG" alt="Profile picture of Norfashah Adira">
+        <p class="photo-hint">Double-tap or double-click me ✨</p>
+      </div>
+      <div class="about-body">
+        <h2>About Me</h2>
+        <p>Hi! I'm Norfashah Adira, a Bachelor of Multimedia Technology student based in Kota Kinabalu, Sabah, Malaysia, specializing in front-end web development, 3D interactive experiences, and digital media design. Take a look around to learn more about my background, technical skill set, and featured multimedia projects.</p>
+        <div class="about-cta">
+          <a class="btn" href="biodata.html">Explore my biodata &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Norfashah Adira binti Masnuh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
