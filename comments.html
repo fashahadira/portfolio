@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Comments | Norfashah Adira</title>
+  <meta name="description" content="Digital portfolio of Norfashah Adira, Multimedia Technology student and WebAR developer in Labuan, Malaysia.">
+  <meta property="og:title" content="Norfashah Adira | Digital Portfolio">
+  <meta name="theme-color" content="#E8D6BF">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Lora:wght@400;500;600&family=Caveat:wght@600&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="side">
+    <a class="brand" href="index.html">Paca<span>.</span></a>
+    <button class="toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks" aria-label="Main">
+      <a href="index.html">Homepage</a>
+      <a href="biodata.html">My Biodata</a>
+      <a href="portfolio.html">My Portfolio</a>
+      <a href="video.html">My Video</a>
+      <a href="comments.html" class="on">Your Comments</a>
+    </nav>
+    <p class="side-foot">Norfashah Adira<br>Labuan, Malaysia</p>
+  </header>
+
+  <main id="home">
+    <div class="head">
+      <h1 class="page-title">Your Comments</h1>
+      <p class="sub">Leave your feedback or get in touch</p>
+    </div>
+
+    <div class="contact">
+      <div class="card">
+        <h2>Send a Message</h2>
+        <form id="commentForm" data-endpoint="https://formspree.io/f/mljbkbpv" novalidate>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your full name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+
+          <label for="comments">Comments / Feedback</label>
+          <textarea id="comments" name="message" placeholder="Write your message here..." required></textarea>
+
+          <button type="submit" class="btn">Submit Comment &rarr;</button>
+        </form>
+        <div id="feedbackMessage" role="status" aria-live="polite" style="display:none"></div>
+      </div>
+
+      <div class="card">
+        <h2>Or Find Me Here</h2>
+        <p class="sub" style="margin-bottom:16px">Connect with my socials and developer profiles</p>
+        <div class="social">
+          <a href="https://github.com/fashahadira" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+          <a href="https://www.linkedin.com/in/pacaa/" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+          <a href="https://www.threads.net/@fashahadira" target="_blank" rel="noopener noreferrer">🧵 Threads</a>
+          <a href="https://www.instagram.com/fashahadira/" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+        </div>
+        <p class="meta" style="margin-top:20px">📍 Based in Kota Kinabalu, Sabah, Malaysia &bull; Usually replies within a day or two</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Norfashah Adira binti Masnuh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
